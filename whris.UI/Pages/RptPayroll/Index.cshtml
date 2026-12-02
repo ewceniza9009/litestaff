@@ -237,6 +237,23 @@
                 </div>
             </div>
 
+            <div class="form-group row" style="margin-top: 10px">
+                <label class="col-md-2" style="padding-top: 5px; font-weight: bold;">Year: </label>
+                <div class="col-md-10">
+                    <kendo-combobox name="PeriodId" style="width: 300px"
+                                    datatextfield="Period"
+                                    datavaluefield="Id"
+                                    value="@Model.DefaultPeriod"
+                                    min-length="3"
+                                    height="520"
+                                    filter="FilterType.Contains"
+                                    placeholder="Year"
+                                    bind-to="@Model.PeriodCmbDs">
+
+                    </kendo-combobox>
+                </div>
+            </div>
+
         </div>
     </div>
 </div>

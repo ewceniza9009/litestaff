@@ -130,7 +130,7 @@ function CmdPreview()
     }
 
     if ($selectedReportId == 6) {
-        window.open(window.location.origin + "/RptPayroll/RepMonthlyPayroll?paramEmploymentType=" + $("#EmploymentType").val() + "&paramPayrollGroupId=" + $("#PayrollGroupId").val() + "&paramCompanyId=" + $("#CompanyId").val() + "&paramBranchId=" + $("#BranchId").val() + "&paramMonthId=" + $("#MonthId").val() + "&paramPeriod=0&paramDepartmentId=" + $("#DepartmentId").val() + "&paramEmployeeId=" + $("#EmployeeId").val(), '_blank').focus();
+        window.open(window.location.origin + "/RptPayroll/RepMonthlyPayroll?paramEmploymentType=" + $("#EmploymentType").val() + "&paramPayrollGroupId=" + $("#PayrollGroupId").val() + "&paramCompanyId=" + $("#CompanyId").val() + "&paramBranchId=" + $("#BranchId").val() + "&paramMonthId=" + $("#MonthId").val() + "&paramPeriod=" + ($("#PeriodId").val() || 0) + "&paramDepartmentId=" + $("#DepartmentId").val() + "&paramEmployeeId=" + $("#EmployeeId").val(), '_blank').focus();
     }
 
     if ($selectedReportId == 7.1) {

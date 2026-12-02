@@ -976,7 +976,7 @@ namespace whris.UI.Pages.RptPayroll
                     MAX(CASE WHEN tpl.TotalSalaryAmount > 0 OR tpl.NetIncome > 0
                              THEN ISNULL(NULLIF(tpl.PayrollRate * 2, 0), e.MonthlyRate)
                              ELSE 0 END) AS MonthlyRateAmount,
-                    SUM(tpl.NetIncome) AS ActualNetSalaryAmount
+                    SUM(tpl.GrossIncomeWithNonTaxable) AS ActualNetSalaryAmount
                 FROM TrnPayrollLine tpl
                 INNER JOIN TrnPayroll tp ON tpl.PayrollId = tp.Id
                 INNER JOIN MstEmployee e ON tpl.EmployeeId = e.Id

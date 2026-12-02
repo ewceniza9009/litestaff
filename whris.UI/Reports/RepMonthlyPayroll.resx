@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -123,10 +123,7 @@
 	MstCompany.Company,
     MstBranch.Branch,
     MstDepartment.Department,
-    CASE TrnPayroll.PeriodId
-        WHEN 7 THEN '2024'
-        WHEN 8 THEN '2025'
-    END AS Year,
+    MstPeriod.Period AS Year,
 
     TrnPayrollLine.EmployeeId,
     MstEmployee.FullName,
@@ -261,6 +258,7 @@ WHERE TrnPayroll.IsLocked = 1
 
 GROUP BY 
     TrnPayroll.PeriodId,
+    MstPeriod.Period,
     TrnPayroll.MonthId,
     TrnPayrollLine.EmployeeId,
     MstEmployee.FullName,
